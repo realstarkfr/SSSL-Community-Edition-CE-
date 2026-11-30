@@ -1,0 +1,18 @@
+PROGRAM SubroutineDemo
+FUNCTION Square(n)
+    RETURN n * n
+END
+FUNCTION SumSquares(n)
+    LET total = 0
+    LET index = 0
+    REPEAT n
+        SET index = index + 1
+        SET total = total + Square(index)
+    END
+    RETURN total
+END
+WHEN MANUAL
+    LET result = SumSquares(5)
+    ASSERT result == 55, "Unexpected result"
+    PRINT result
+END

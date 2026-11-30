@@ -1,0 +1,16 @@
+# MISSION 03: Cargo Commander
+# Goal: plan fictional cargo without touching the live game.
+PROGRAM CargoCommander
+FUNCTION Plan(stock, slots)
+    RETURN TRANSFER.SAFE_QUANTITY(stock, slots)
+END
+WHEN MANUAL
+    LET planned = Plan(12, 4)
+    ASSERT planned == 4, "Cargo exceeds available slots"
+    IF planned == 4
+        PRINT "CARGO PLAN APPROVED"
+        PRINT planned
+    ELSE
+        PRINT "CHECK THE CARGO PLAN"
+    END
+END

@@ -1,0 +1,6 @@
+# SSSLP1 math_client 1.0.0 math_demo@1.0.0 3b852bdd
+PROGRAM PackageClient
+WHEN MANUAL
+    PRINT "math_demo dependency installed"
+    PRINT MATH.POW(5, 2)
+END

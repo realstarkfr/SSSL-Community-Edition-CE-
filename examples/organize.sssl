@@ -1,0 +1,8 @@
+# Explicitly opt in to Tarot uploads. Never enable this on a valued run first.
+PROGRAM Organize
+WHEN MANUAL
+    IF STORAGE.TAROT < 10
+        UPLOAD TAROT 1
+        PRINT "One Tarot archived"
+    END
+END

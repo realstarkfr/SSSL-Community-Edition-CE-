@@ -1,0 +1,173 @@
+{
+  "keywords": [
+    "PROGRAM",
+    "FUNCTION",
+    "WHEN",
+    "END",
+    "IF",
+    "ELSE",
+    "REPEAT",
+    "LET",
+    "SET",
+    "RETURN",
+    "ASSERT",
+    "PRINT",
+    "UPLOAD",
+    "DOWNLOAD",
+    "AND",
+    "OR",
+    "NOT"
+  ],
+  "events": [
+    "MANUAL",
+    "ROUND_START",
+    "ROUND_END",
+    "BOSS_ACTIVE",
+    "INVENTORY_FULL",
+    "SHOP_ENTER",
+    "SHOP_EXIT",
+    "HAND_END"
+  ],
+  "partitions": [
+    "TAROT",
+    "PLANET",
+    "SPECTRAL",
+    "BROADCAST",
+    "MODDED",
+    "JOKER"
+  ],
+  "paths": [
+    "MONEY",
+    "INVENTORY.FREE",
+    "INVENTORY.JOKER_FREE",
+    "STORAGE.TOTAL",
+    "STORAGE.TAROT",
+    "STORAGE.PLANET",
+    "STORAGE.SPECTRAL",
+    "STORAGE.BROADCAST",
+    "STORAGE.MODDED",
+    "STORAGE.JOKER"
+  ],
+  "library": [
+    {
+      "name": "MATH.ABS",
+      "arity": 1,
+      "description": "Absolute value"
+    },
+    {
+      "name": "MATH.MIN",
+      "arity": 2,
+      "description": "Minimum of two numbers"
+    },
+    {
+      "name": "MATH.MAX",
+      "arity": 2,
+      "description": "Maximum of two numbers"
+    },
+    {
+      "name": "MATH.CLAMP",
+      "arity": 3,
+      "description": "Clamp value to inclusive range"
+    },
+    {
+      "name": "MATH.FLOOR",
+      "arity": 1,
+      "description": "Round toward negative infinity"
+    },
+    {
+      "name": "MATH.CEIL",
+      "arity": 1,
+      "description": "Round toward positive infinity"
+    },
+    {
+      "name": "MATH.ROUND",
+      "arity": 1,
+      "description": "Round to nearest integer, ties away from zero"
+    },
+    {
+      "name": "MATH.SQRT",
+      "arity": 1,
+      "description": "Nonnegative square root"
+    },
+    {
+      "name": "MATH.POW",
+      "arity": 2,
+      "description": "Power within scalar bounds"
+    },
+    {
+      "name": "TEXT.LENGTH",
+      "arity": 1,
+      "description": "Byte length of a string"
+    },
+    {
+      "name": "TEXT.UPPER",
+      "arity": 1,
+      "description": "ASCII uppercase"
+    },
+    {
+      "name": "TEXT.LOWER",
+      "arity": 1,
+      "description": "ASCII lowercase"
+    },
+    {
+      "name": "TEXT.CONCAT",
+      "arity": 2,
+      "description": "Concatenate two strings within length limit"
+    },
+    {
+      "name": "TEXT.SLICE",
+      "arity": 3,
+      "description": "Slice using one-based byte start and byte count"
+    },
+    {
+      "name": "TEXT.CONTAINS",
+      "arity": 2,
+      "description": "Literal substring search"
+    },
+    {
+      "name": "TEXT.STARTS_WITH",
+      "arity": 2,
+      "description": "Literal prefix check"
+    },
+    {
+      "name": "TEXT.ENDS_WITH",
+      "arity": 2,
+      "description": "Literal suffix check"
+    },
+    {
+      "name": "TEXT.EQUAL_IGNORE_CASE",
+      "arity": 2,
+      "description": "ASCII case-insensitive equality"
+    },
+    {
+      "name": "UTIL.IS_NUMBER",
+      "arity": 1,
+      "description": "Is a number"
+    },
+    {
+      "name": "UTIL.IS_STRING",
+      "arity": 1,
+      "description": "Is a string"
+    },
+    {
+      "name": "UTIL.IS_BOOLEAN",
+      "arity": 1,
+      "description": "Is a boolean"
+    },
+    {
+      "name": "UTIL.TO_NUMBER",
+      "arity": 1,
+      "description": "Convert a strict signed decimal string"
+    },
+    {
+      "name": "TRANSFER.SAFE_QUANTITY",
+      "arity": 2,
+      "description": "Advisory move count from stock and free slots, capped at eight"
+    },
+    {
+      "name": "TRANSFER.CAN_MOVE",
+      "arity": 3,
+      "description": "Advisory capacity check for a requested quantity"
+    }
+  ]
+}

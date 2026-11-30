@@ -1,0 +1,118 @@
+{
+  "name": "sssl-language-support",
+  "displayName": "SSSL Language Support",
+  "description": "SSSL language tools for Project DATAVERSE by Kingsofnine Studios.",
+  "version": "1.0.3",
+  "publisher": "kingsofnine-studios",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "icon": "icons/extension.png",
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:sssl",
+    "onCommand:sssl.configureLua",
+    "onCommand:sssl.checkToolchain"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": "limited",
+      "description": "Syntax and completions only. External Lua processes require a trusted workspace and user-configured executable.",
+      "restrictedConfigurations": [
+        "sssl.luaExecutable"
+      ]
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "sssl",
+        "aliases": [
+          "SSSL",
+          "Streaming Server Scripting Language"
+        ],
+        "extensions": [
+          ".sssl"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/sssl.png",
+          "dark": "./icons/sssl.png"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "sssl",
+        "scopeName": "source.sssl",
+        "path": "./syntaxes/sssl.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "sssl",
+        "path": "./snippets/sssl.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "sssl.compile",
+        "title": "SSSL: Compile Current Program",
+        "icon": "$(check)"
+      },
+      {
+        "command": "sssl.run",
+        "title": "SSSL: Run MANUAL Handler (Offline)",
+        "icon": "$(play)"
+      },
+      {
+        "command": "sssl.listing",
+        "title": "SSSL: Show Bytecode Listing"
+      },
+      {
+        "command": "sssl.configureLua",
+        "title": "SSSL: Configure Lua Executable"
+      },
+      {
+        "command": "sssl.checkToolchain",
+        "title": "SSSL: Check Toolchain"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "sssl.compile",
+          "when": "resourceLangId == sssl",
+          "group": "navigation@1"
+        },
+        {
+          "command": "sssl.run",
+          "when": "resourceLangId == sssl",
+          "group": "navigation@2"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "SSSL",
+      "properties": {
+        "sssl.luaExecutable": {
+          "type": "string",
+          "default": "",
+          "scope": "application",
+          "description": "Absolute path to a trusted standalone Lua 5.1-5.5 or LuaJIT executable (5.5 recommended target; verify with Check Toolchain). Not the Balatro or LOVE executable."
+        },
+        "sssl.diagnosticsOnEdit": {
+          "type": "boolean",
+          "default": true,
+          "scope": "application",
+          "description": "Compile SSSL source after editing when the Lua executable is configured and the workspace is trusted."
+        }
+      }
+    }
+  },
+  "license": "MIT"
+}

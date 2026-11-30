@@ -1,0 +1,21 @@
+{
+  "distribution_version": "1.0.3",
+  "channel": "stable",
+  "archive_name": "SSSL_1.0.3_COMMUNITY",
+  "extension_version": "1.0.3",
+  "core_version": "1.0.0",
+  "workspace_schema": 1,
+  "preview_identity": "kingsofnine_sssl_studio_preview",
+  "core_sha256": {
+    "src/editor.lua": "f8217b22bb3392bb7a9086cb7505dac8c291b91eafbaee0a86425aab35c43c0e",
+    "src/frame_driver.lua": "762a28f85ef4bbc3a9eea86430d401ac7ab8f88d242d77aaa98ceaec7e215317",
+    "src/love_workspace_store.lua": "daa394f31a16475b5822b46ece799555a9206b5ffbfd25751c594abb10beffce",
+    "src/package_manager.lua": "ee9fd0c84eddf2354a12d3ed4a24f36248ddddd89158712b7f447352c19025ce",
+    "src/rc8_adapter.lua": "32ae897242c0e6bdf6986a6a99034f9a7e963f420a24e0de8566c4ed64069cf7",
+    "src/sssl.lua": "29b64a5740f6287350056a0a1a9186e391912d8ee28b75591885cee5ce3c2e05",
+    "src/studio.lua": "40bb9fde9d1c22a6490d909a42294ee8727cf3c3a61c48fcd1f40e0fb410157e",
+    "src/supervisor.lua": "9f9e0e78a23330323f3e9f4981a94cdf06d149e446f4a5cf069e2c48a52da6f8",
+    "src/workspace.lua": "84e7d8655a365c6a3e0f3641f5b61de7f933deed5b0b17e7c404d4ef8ab4fdd0",
+    "src/workspace_codec.lua": "408f27066522204827e1ba8a140647f2f3b9d3df6b313f62d077c23b1dcec43e"
+  }
+}

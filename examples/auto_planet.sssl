@@ -1,0 +1,11 @@
+# Enable only the Planet download permission before running.
+PROGRAM AutoPlanet
+WHEN ROUND_START
+    LET amount = 1
+    IF STORAGE.PLANET >= amount AND INVENTORY.FREE >= amount
+        DOWNLOAD PLANET amount
+        PRINT "Planet restored"
+    ELSE
+        PRINT "No eligible capacity or stock"
+    END
+END

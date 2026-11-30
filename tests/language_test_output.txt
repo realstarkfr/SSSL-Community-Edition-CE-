@@ -1,0 +1,21 @@
+PASS SSSL: 1104 assertions (Lua runtime, synthetic host)
+PASS SUBROUTINE: 416 additional assertions (functions, compiler linking, diagnostics)
+PASS SUPERVISOR: 135 additional assertions (fairness, shared limits, uncertainty)
+SUBTOTAL BEFORE EXAMPLE CHECKS: 1655 assertions
+PASS EXAMPLES AND BOUNDARY: 7 additional assertions
+FINAL TOTAL: 1662 assertions
+PASS WORKSPACE: 395 assertions (codec, real temp-file shim, lifecycle, failures)
+WORKSPACE RELEASE TOTAL: 2057 assertions
+PASS STUDIO CORE: 264 assertions (editing, highlighting, breakpoints, stepping, source approvals)
+PASS RESOURCE MANAGER PREVIEW: 16 assertions (LÖVE callbacks mocked)
+PASS STUDIO PREVIEW: 32 assertions (LÖVE callbacks mocked, no rendering verification)
+DEVELOPER STUDIO RELEASE TOTAL: 2353 assertions
+PASS HYPERVISOR: 364 assertions (admission, weighted fairness, process controls, profiling, lock and reload)
+HYPERVISOR RELEASE TOTAL: 2717 assertions
+PASS STANDARD LIBRARY: 239 assertions
+DEVELOPER TOOLCHAIN RELEASE TOTAL: 2956 assertions
+PASS PACKAGE MANAGER: 308 assertions (codec, version graph, atomic persistence, permissions, preview callbacks)
+PACKAGE MANAGER RELEASE TOTAL: 3264 assertions
+PASS GENESIS: 1619 additional assertions (frame gate, control bytes, malformed source and packages)
+GENESIS RELEASE TOTAL: 4883 assertions
+PASS: Lua syntax compilation

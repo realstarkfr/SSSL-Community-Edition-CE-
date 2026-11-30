@@ -1,0 +1,5 @@
+GENESIS synthetic benchmark | Lua 5.4 | no Balatro, no actual GPU or native card transfers
+Compile function+loop program | 1000 repetitions | 0.084244 CPU s | 84.244 us/repetition | retained Lua heap delta 0.38 KiB
+Execute 32-iteration function+loop handler | 1000 repetitions | 0.510450 CPU s | 510.450 us/repetition | retained Lua heap delta 16.91 KiB
+Idle eight-program supervisor tick | 10000 repetitions | 0.019738 CPU s | 1.974 us/repetition | retained Lua heap delta -0.12 KiB
+Measurement is machine-specific, uses synthetic pure-Lua workload, and does not establish Balatro frame time or memory use.

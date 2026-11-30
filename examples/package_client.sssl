@@ -1,0 +1,5 @@
+PROGRAM PackageClient
+WHEN MANUAL
+    PRINT "math_demo dependency installed"
+    PRINT MATH.POW(5, 2)
+END

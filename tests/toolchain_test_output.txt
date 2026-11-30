@@ -1,0 +1,1 @@
+PASS TOOLCHAIN: 62 checks (real Lua 5.4 CLI subprocess, mocked VS Code extension APIs)

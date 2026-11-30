@@ -1,0 +1,55 @@
+{
+  "New program": {
+    "prefix": "program",
+    "body": [
+      "PROGRAM ${1:MyProgram}",
+      "",
+      "WHEN MANUAL",
+      "    ${0:PRINT \"Hello, DATAVERSE\"}",
+      "END"
+    ],
+    "description": "New manual SSSL program"
+  },
+  "Event handler": {
+    "prefix": "when",
+    "body": [
+      "WHEN ${1|MANUAL,ROUND_START,ROUND_END,BOSS_ACTIVE,INVENTORY_FULL,SHOP_ENTER,SHOP_EXIT,HAND_END|}",
+      "    $0",
+      "END"
+    ]
+  },
+  "Function": {
+    "prefix": "function",
+    "body": [
+      "FUNCTION ${1:Calculate}(${2:x})",
+      "    RETURN ${0:x}",
+      "END"
+    ]
+  },
+  "Conditional": {
+    "prefix": "if",
+    "body": [
+      "IF ${1:TRUE}",
+      "    $0",
+      "END"
+    ]
+  },
+  "Repeat": {
+    "prefix": "repeat",
+    "body": [
+      "REPEAT ${1:3}",
+      "    $0",
+      "END"
+    ]
+  },
+  "Safe download": {
+    "prefix": "reserve",
+    "body": [
+      "LET qty = TRANSFER.SAFE_QUANTITY(STORAGE.PLANET, INVENTORY.FREE)",
+      "IF qty > 0",
+      "    DOWNLOAD PLANET qty",
+      "END"
+    ],
+    "description": "Advisory capacity check; still requires native permission and transfer gate."
+  }
+}

@@ -1,0 +1,7 @@
+# MISSION 01: First Contact
+# Goal: send your first message from the DATAVERSE.
+PROGRAM FirstContact
+WHEN MANUAL
+    PRINT "HELLO, DATAVERSE!"
+    PRINT TEXT.CONCAT("System status: ", TEXT.UPPER("online"))
+END

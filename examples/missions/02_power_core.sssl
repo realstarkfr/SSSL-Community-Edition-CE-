@@ -1,0 +1,13 @@
+# MISSION 02: Power Core
+# Goal: charge a fictional power core to exactly 100.
+# This is just a local number, not real hardware or game state.
+PROGRAM PowerCore
+WHEN MANUAL
+    LET charge = 0
+    REPEAT 5
+        SET charge = charge + 20
+    END
+    ASSERT charge == 100, "Power core not ready"
+    PRINT charge
+    PRINT "POWER CORE ONLINE"
+END

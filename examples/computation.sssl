@@ -1,0 +1,12 @@
+PROGRAM Compute
+WHEN MANUAL
+    LET total = 0
+    REPEAT 5
+        SET total = total + 2
+    END
+    IF total == 10 AND NOT FALSE
+        PRINT total
+    ELSE
+        PRINT "unexpected result"
+    END
+END

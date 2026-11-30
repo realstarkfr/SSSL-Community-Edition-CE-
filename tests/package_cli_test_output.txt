@@ -1,0 +1,1 @@
+PASS PACKAGE CLI: 14 checks (Lua subprocess, canonical examples, CRLF transport, invalid inputs)

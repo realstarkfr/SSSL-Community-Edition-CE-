@@ -1,0 +1,53 @@
+{
+  "name": "SSSL",
+  "scopeName": "source.sssl",
+  "patterns": [
+    {
+      "name": "comment.line.number-sign.sssl",
+      "match": "#.*$"
+    },
+    {
+      "name": "string.quoted.double.sssl",
+      "begin": "\"",
+      "end": "\"|$",
+      "patterns": [
+        {
+          "name": "constant.character.escape.sssl",
+          "match": "\\\\[\"\\\\]"
+        },
+        {
+          "name": "invalid.illegal.escape.sssl",
+          "match": "\\\\."
+        }
+      ]
+    },
+    {
+      "name": "support.function.sssl",
+      "match": "(?i:\\b(?:TEXT\\.EQUAL_IGNORE_CASE|TRANSFER\\.SAFE_QUANTITY|TRANSFER\\.CAN_MOVE|TEXT\\.STARTS_WITH|UTIL\\.IS_BOOLEAN|TEXT\\.ENDS_WITH|UTIL\\.IS_NUMBER|UTIL\\.IS_STRING|UTIL\\.TO_NUMBER|TEXT\\.CONTAINS|TEXT\\.LENGTH|TEXT\\.CONCAT|MATH\\.CLAMP|MATH\\.FLOOR|MATH\\.ROUND|TEXT\\.UPPER|TEXT\\.LOWER|TEXT\\.SLICE|MATH\\.CEIL|MATH\\.SQRT|MATH\\.ABS|MATH\\.MIN|MATH\\.MAX|MATH\\.POW)\\b)"
+    },
+    {
+      "name": "support.variable.sssl",
+      "match": "(?i:\\b(?:INVENTORY\\.JOKER_FREE|STORAGE\\.BROADCAST|STORAGE\\.SPECTRAL|INVENTORY\\.FREE|STORAGE\\.PLANET|STORAGE\\.MODDED|STORAGE\\.TOTAL|STORAGE\\.TAROT|STORAGE\\.JOKER|MONEY)\\b)"
+    },
+    {
+      "name": "keyword.control.sssl",
+      "match": "(?i:\\b(?:FUNCTION|DOWNLOAD|PROGRAM|REPEAT|RETURN|ASSERT|UPLOAD|PRINT|WHEN|ELSE|END|LET|SET|AND|NOT|IF|OR)\\b)"
+    },
+    {
+      "name": "constant.language.sssl",
+      "match": "(?i:\\b(?:INVENTORY_FULL|ROUND_START|BOSS_ACTIVE|SHOP_ENTER|ROUND_END|SHOP_EXIT|BROADCAST|HAND_END|SPECTRAL|MANUAL|PLANET|MODDED|TAROT|JOKER|FALSE|TRUE)\\b)"
+    },
+    {
+      "name": "constant.numeric.sssl",
+      "match": "\\b\\d+(?:\\.\\d+)?\\b"
+    },
+    {
+      "name": "keyword.operator.sssl",
+      "match": "==|!=|<=|>=|[-+*/%=<>]"
+    },
+    {
+      "name": "entity.name.function.sssl",
+      "match": "\\b[A-Za-z_][A-Za-z_0-9]*(?=\\s*\\()"
+    }
+  ]
+}

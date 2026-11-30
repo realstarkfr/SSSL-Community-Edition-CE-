@@ -1,0 +1,57 @@
+SSSL 1.0.3 - COMMUNITY | Kingsofnine Studios
+=================================================
+
+WELCOME TO MISSION CONTROL!
+Your mission: bring SSSL online, then run your first program.
+No admin powers, no live game access, no unnecessary chaos.
+
+
+WINDOWS FILE ICON (optional, no administrator required)
+1. Right-click the ZIP and choose Extract All. Open the inner
+   SSSL_1.0.3_COMMUNITY folder, not the ZIP viewer.
+2. Double-click Setup-SSSL-Windows.cmd. It finds Code.exe in the usual
+   installation locations or asks you to enter its full path.
+3. Read the status output. If Windows already has a .sssl default app,
+   the installer will not replace it. In Settings > Apps > Default apps,
+   search for .sssl and choose Kingsofnine SSSL / SSSL Program if offered.
+   Windows may list the handler using its associated VS Code name instead.
+4. Refresh Explorer. If needed, sign out and back in. Use
+   Check-SSSL-Windows.cmd to see the registered command and icon path status.
+
+If PowerShell reports that the script is blocked, first inspect the script
+and confirm you trust this ZIP. Right-click the downloaded ZIP > Properties
+> Unblock (if shown), then Extract All again. Alternatively open PowerShell
+in this folder and unblock only the reviewed registration script:
+    Unblock-File -LiteralPath '.\windows\Register-SSSL.ps1'
+Then retry the setup. Do not disable security or change system-wide policy.
+If organizational policy blocks execution, respect that policy.
+For a custom VS Code location, open PowerShell here and run:
+    .\Setup-SSSL-Windows.cmd -CodePath 'C:\path\to\Code.exe'
+To remove registration, first select another Windows default if SSSL is
+selected, then double-click Remove-SSSL-Windows.cmd.
+
+VS CODE (separate from Windows Explorer)
+1. Open VS Code > Extensions > ... > Install from VSIX...
+2. Select SSSL_Language_Support-1.0.3.vsix from this folder.
+3. Open examples\standard_library.sssl. Highlighting, autocomplete, hover
+   documentation and the language icon fallback need no Lua installation.
+   Active VS Code icon themes may override the default language icon.
+4. To compile/run, use a trusted standalone Lua executable (5.5 recommended target).
+   If you already have Lua 5.5, use that executable. Older Lua 5.1-5.4
+   and LuaJIT are compatibility targets; verify your actual installation.
+   Press Ctrl+Shift+P and run SSSL: Configure Lua Executable. Select your
+   actual Lua executable and confirm the offline check. No Lua is bundled.
+5. Run SSSL: Check Toolchain, then use the check/play icons in the editor
+   toolbar or the corresponding SSSL commands. Results appear in Output, including the detected Lua runtime family.
+
+Core runtime remains 1.0.0. This is a standalone developer package, not
+an installable Balatro mod. The editor and offline VM do not access the
+live game. Windows registry behavior and VS Code GUI are not live-tested.
+See RUNTIME-UNITY.md, POLISH-QA.md and RELEASE.md for verification and remaining gates.
+
+CHANNEL: stable. See PUBLISHING.md and GITHUB-QA.md.
+Stable candidate. Confirm license and artwork rights before publishing.
+
+FIRST CONTACT: Open examples\missions\01_hello_dataverse.sssl.
+Run SSSL: Run MANUAL Handler (Offline). Expect HELLO, DATAVERSE!
+Explore MISSIONS.md for the next two challenges.

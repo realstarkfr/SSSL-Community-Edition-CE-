@@ -1,0 +1,13 @@
+# SSSLP1 math_demo 1.0.0 - 457d7185
+PROGRAM StandardLibrary
+FUNCTION Reserve(stock, slots)
+    RETURN TRANSFER.SAFE_QUANTITY(stock, slots)
+END
+WHEN MANUAL
+    LET quantity = Reserve(40, 3)
+    ASSERT quantity == 3, "Reserve calculation failed"
+    ASSERT MATH.ROUND(-2.5) == -3
+    ASSERT TEXT.CONTAINS("SSSL", "SS")
+    PRINT TEXT.CONCAT("Hello, ", TEXT.UPPER("dataverse"))
+    PRINT MATH.POW(quantity, 2)
+END

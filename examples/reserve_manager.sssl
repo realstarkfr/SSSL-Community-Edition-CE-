@@ -1,0 +1,22 @@
+# Explicitly grant Planet download permission in trusted UI.
+PROGRAM ReserveManager
+FUNCTION Min(a, b)
+    IF a < b
+        RETURN a
+    ELSE
+        RETURN b
+    END
+END
+FUNCTION SafeQuantity(stock, free)
+    RETURN Min(Min(stock, free), 3)
+END
+WHEN MANUAL
+    LET count = SafeQuantity(STORAGE.PLANET, INVENTORY.FREE)
+    ASSERT count >= 0, "Invalid inventory count"
+    IF count > 0
+        DOWNLOAD PLANET count
+        PRINT "Reserve cards restored"
+    ELSE
+        PRINT "No stock or free space"
+    END
+END

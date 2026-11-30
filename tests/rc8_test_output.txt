@@ -1,0 +1,74 @@
+PASS: ledger bounds, stack arithmetic, stale revisions, invalid state, missing definitions and detached snapshots
+PASS: mocked native lifecycle, mod tab, standby/online status and read-only public API
+TOTAL: 1010 assertions passed (offline mocks; no Balatro runtime)
+PASS: 52 vanilla center round trips using mocked native methods
+PASS: shared capacity, bulk stacking, protected metadata, missing definitions, banned cards and state gates
+PASS: uncertain removal, creation, missing result and foreign run replacement journals
+PASS: native-shaped mod tab callbacks, dynamic refresh and stale-view rejection
+PHASE B: 1103 targeted assertions passed
+TOTAL A+B: 2113 assertions passed (offline mocks; no Balatro runtime)
+PASS: collateral removal detection, incomplete card creation and standby status
+ADDITIONAL: 9 assertions passed
+FINAL TOTAL: 2122 assertions passed (offline mocks; no Balatro runtime)
+PASS: independent quotas, 286 legacy distributions, locked migration, detached partition reports, scoped bulk and UI filters
+PHASE C: 4917 targeted assertions passed
+TOTAL A+B+C: 7039 assertions passed (offline mocks; no Balatro runtime)
+PASS: seven atlas-backed voucher registrations, all eight capacity tiers, independent full banks, duplicate and out-of-order redemption, deferred receipts, preserved recovery, bounded bulk transfer and run isolation
+PHASE D: 600 targeted assertions passed
+TOTAL A+B+C+D: 7639 assertions passed (offline mocks; no Balatro runtime)
+PASS: search by name/key/category, favorite validation and isolation, four sort modes, capacity meters, scoped bulk, Get 5 capacity checks, stale views, native widget fallback and locked journal UI
+PHASE E: 483 targeted assertions passed
+TOTAL A+B+C+D+E: 8122 assertions passed (offline mocks; no Balatro runtime)
+PASS: pagination, whole-filter bulk scope across pages, filter reset and sort cycling
+PHASE E additional: 14 assertions passed
+FINAL TOTAL A+B+C+D+E: 8136 assertions passed (offline mocks; no Balatro runtime)
+PASS: local adoption, canonical seals, five-checkpoint rotation, detached reports, primitive reload simulation, corruption locks, native uncertainty evidence and read-only Recovery UI
+PHASE F: 444 targeted assertions passed
+FINAL TOTAL A+B+C+D+E+F: 8580 assertions passed (offline mocks; no Balatro runtime)
+PASS: 86 RC11 Broadcast center round trips, exact opt-in mod adapter, five independent banks at all eight tiers, old schema preservation, content removal/reinstall, restriction gates, metadata protection, uncertain creation lock and native UI filters
+PHASE G: 1646 targeted assertions passed
+FINAL TOTAL A+B+C+D+E+F+G: 10226 assertions passed (offline mocks; no Balatro runtime)
+QUANTUM BENCH: 64 native-shaped mock downloads from five max-capacity stacks: 50.18 ms CPU
+QUANTUM BENCH: 650 distinct stacks, 5 checkpoints, 32 readiness checks: direct 835.86 ms CPU / scoped 25.91 ms CPU; full integrity checks 32 -> 1
+QUANTUM BENCH: 81,750 stored units / 16,354 distinct synthetic records, summary 307.01 ms CPU (one checkpoint, unavailable definitions)
+PASS: preview isolation and fresh transfer validation, max-capacity compact batch, 650 registered/built-in types, 16,354 unavailable synthetic records, bounded fallback, full public status and selected checkpoint details
+PHASE H: 891 targeted assertions passed
+FINAL TOTAL A+B+C+D+E+F+G+H: 11117 assertions passed (offline mocks; no Balatro runtime)
+PASS: RC1 vanilla recreation postconditions, exact availability, changed-state/center/seal hook guards, reentrant calls, native inspection/commit failure locks, malformed journal and primitive save round-trip
+RC1: 173 targeted assertions passed
+FINAL TOTAL ALWAYS ONLINE RC1: 11290 assertions passed (offline mocks; no Balatro runtime)
+PASS: RC2 all 25 sprite coordinates, atlas declarations, missing-art fallback, noninteractive sprites, HUD lifecycle and guard, animation without allocations, overlay ownership, actual transfer callbacks, tier evolution and HUD preference
+RC2: 264 targeted assertions passed
+FINAL TOTAL VISUAL INFRASTRUCTURE RC2: 11554 assertions passed (offline mocks; no Balatro runtime)
+PASS: Warfare registrations, native Utility transfers, boss/Firewall gates, base scoring penalties, Joker/Deck effects, Utility receipts and expiry, integrity lock, pack pools and bans
+WARFARE: 418 targeted assertions passed
+FINAL TOTAL INFRASTRUCTURE WARFARE: 11972 assertions passed (offline mocks; no Balatro runtime)
+PASS: native neutral multipliers, copied definition fields, ordinary transfers in all three safe states, exact rejection diagnostics, bulk no-op reasons and UI round-trip
+TRANSFER RESTORED: 434 targeted assertions passed
+FINAL TOTAL TRANSFER RESTORED RC2: 12406 assertions passed (offline mocks; no Balatro runtime)
+PASS: native attribute taxonomy collisions, pending use, invalidated bulk actions, lost journal protection, post-commit native save requests, active-Blind Utility and Boss gates, booster localization and modifier-aware tooltips
+LOGIC HARDENED: 151 targeted assertions passed
+FINAL TOTAL LOGIC HARDENED RC3: 12557 assertions passed (offline mocks; no Balatro runtime)
+PASS: opt-in terminal, real native transfer population, sequential capacity grants, native shop voucher staging, Utility spawn limits, future Boss selection, stale/locked/disabled checks and bounded diagnostics
+DEVELOPER TERMINAL: 206 targeted assertions passed
+FINAL TOTAL DEVELOPER TERMINAL RC4: 12763 assertions passed (offline mocks; no Balatro runtime)
+PASS: native-shaped Sell/Use/foreign button preservation, queued uploads, stale clicks, dynamic block reasons, unknown card and area exclusion, full inventory, Utility round trip, native save request, owned-overlay download-and-close and run isolation
+QUICK TRANSFER: 119 targeted assertions passed
+RC5 regression + RC6 baseline: 12882 assertions passed (offline mocks; no Balatro runtime)
+PASS: native-shaped save/load fixtures for all vanilla consumables, unregistered modded consumables, scaled Joker states, editions/stickers, quantity data, distinct snapshot stacks, missing content, full native Joker area, byte limits, unsafe metadata, interruption lock, deselected quick upload and Joker UI
+UNIVERSAL STORAGE: 1178 targeted assertions passed
+RC6 regression subtotal: 14060 assertions passed (offline mocks; no Balatro runtime)
+PASS: HYPERSCALE 60,038,100 slots, full six-bank native-snapshot stacks, RC6 checkpoint compatibility, bounded bulk, scaled Joker state, high revision diagnostics
+HYPERSCALE: 75 targeted assertions passed
+PASS: detached native load rejection and disposal, retry without data loss, foreign inventory mutation lock, active-hook uncertainty, constructor failure lock, late UI hook reattachment and real queued transfers
+PASS SSSL + RC8 actual transfer service: 39 additional assertions (native game objects mocked)
+PASS SSSL SUPERVISOR + RC8: 44 additional assertions (native objects mocked)
+PASS SSSL WORKSPACE + RC8: 45 additional assertions (native game and LÖVE FS mocked)
+PASS SSSL DEVELOPER STUDIO + RC8: 64 additional assertions (native game objects mocked)
+PASS SSSL HYPERVISOR + RC8: 93 additional assertions (native game objects mocked)
+PASS SSSL STANDARD LIBRARY + RC8: 36 additional assertions (native objects mocked)
+PASS SSSL PACKAGE MANAGER + RC8: 49 additional assertions (native objects mocked)
+PASS SSSL GENESIS FRAME DRIVER + RC8: 109 additional assertions (native objects mocked)
+TRANSFER ASSURANCE: 550 targeted assertions passed
+FINAL TOTAL RC8: 14685 assertions passed (offline mocks; no Balatro runtime)
+PASS: Lua syntax compilation
